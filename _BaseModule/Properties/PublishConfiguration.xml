@@ -1,5 +1,5 @@
 <Publish>
-  <ModId Value="" />
+  <ModId Value="141524" />
   <DisplayName Value="kjmci Assets Dynamic Features (WE-Addon)" />
   <ShortDescription Value="A WriteEverywhere Module to add Dynamic Features to kjmci's Assets" />
   <LongDescription># kjmci's Asset Dynamic WE-Addon
@@ -14,15 +14,16 @@ This Mod will expand with every new Asset released by kjmci.
 
 ## Features
 - Works **automatically**, you don't need any WE knowledge whatsoever!
-- Dynamic and changeable station name display
+- Dynamic and changeable station name display and Streetnames
 
 ---
 
-##  Requirements and supported Assets
+##  Requirements
 - [Write Everywhere](https://mods.paradoxplaza.com/mods/92908/Windows) – required
 
+## Supported Assets
 - [Gold Street Metro Station](https://mods.paradoxplaza.com/mods/141059/Any)
-
+- [TfL Cycle Hire Scheme Dock](https://mods.paradoxplaza.com/mods/143386/Any)
 
 ---
 
@@ -35,14 +36,18 @@ This Mod will expand with every new Asset released by kjmci.
 ##  Enjoy &amp; Share Your Feedback!</LongDescription>
   <Thumbnail Value="Properties/Thumbnail.png" />
   <ForumLink Value="https://forum.paradoxplaza.com/forum/threads/kjmci-assets-dynamic-features-we-addon.1917481/" />
-  <ModVersion Value="1.0" />
+  <ModVersion Value="1.1" />
   <GameVersion Value="1.*" />
-  <ChangeLog># Version 1.0 Release</ChangeLog>
+  <ChangeLog># Version 1.1 Update
+
+## Added
+- Support for the new TfL Cycle Hire Scheme Dock Asset</ChangeLog>
   <Tag Value="Code Mod" />
   <Screenshot Value="Screenshots\Screenshot_1.jpg" />
   <Screenshot Value="Screenshots\Screenshot_2.jpg" />
   <Screenshot Value="Screenshots\Screenshot_3.jpg" />
   <Screenshot Value="Screenshots\Screenshot_4.jpg" />
+  <Screenshot Value="Screenshots\Screenshot_5.jpg" />
   <Dependency Id="92908" ModVersion="" DisplayName="Write Everywhere" />
   <ExternalLink Type="github" Url="https://github.com/UnMaestro/kjmci-assets-WE-Integration" />
   <ExternalLink Type="discord" Url="https://discord.com/channels/1024242828114673724/1456375325637349540" />

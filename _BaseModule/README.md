@@ -10,15 +10,16 @@ This Mod will expand with every new Asset released by kjmci.
 
 ## Features
 - Works **automatically**, you don't need any WE knowledge whatsoever!
-- Dynamic and changeable station name display
+- Dynamic and changeable station name display and Streetnames
 
 ---
 
-##  Requirements and supported Assets
+##  Requirements
 - [Write Everywhere](https://mods.paradoxplaza.com/mods/92908/Windows) – required
 
+## Supported Assets
 - [Gold Street Metro Station](https://mods.paradoxplaza.com/mods/141059/Any)
-
+- [TfL Cycle Hire Scheme Dock](https://mods.paradoxplaza.com/mods/143386/Any)
 
 ---
 
