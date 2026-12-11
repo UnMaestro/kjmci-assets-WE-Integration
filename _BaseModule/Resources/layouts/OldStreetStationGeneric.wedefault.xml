@@ -27,6 +27,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Background2">
@@ -56,6 +57,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="Text">
@@ -85,5 +87,7 @@
         <colorMask3>FFFFFF</colorMask3>
       </defaultStyle>
     </self>
+    <updateGroup>0x00000201</updateGroup>
+    <updateGroup>0x00001501</updateGroup>
   </children>
 </WELayout>

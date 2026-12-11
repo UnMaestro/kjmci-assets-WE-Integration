@@ -56,7 +56,11 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000201</updateGroup>
+      <updateGroup>0x00001201</updateGroup>
+      <updateGroup>0x00001501</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="BackBg">
@@ -115,7 +119,11 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000201</updateGroup>
+      <updateGroup>0x00001201</updateGroup>
+      <updateGroup>0x00001501</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="LeftBg">
@@ -174,6 +182,9 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000201</updateGroup>
+      <updateGroup>0x00001201</updateGroup>
+      <updateGroup>0x00001501</updateGroup>
     </children>
     <children>
       <self itemName="BuildingName">
@@ -205,7 +216,10 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000201</updateGroup>
+      <updateGroup>0x00001501</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
   <children>
     <self itemName="RightBg">
@@ -264,6 +278,9 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000201</updateGroup>
+      <updateGroup>0x00001201</updateGroup>
+      <updateGroup>0x00001501</updateGroup>
     </children>
     <children>
       <self itemName="BuildingName">
@@ -295,6 +312,9 @@
           <colorMask3>FFFFFF</colorMask3>
         </defaultStyle>
       </self>
+      <updateGroup>0x00000201</updateGroup>
+      <updateGroup>0x00001501</updateGroup>
     </children>
+    <updateGroup>0x00000000</updateGroup>
   </children>
 </WELayout>

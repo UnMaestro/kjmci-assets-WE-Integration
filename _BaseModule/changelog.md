@@ -1,4 +1,4 @@
-# Version 1.1 Update
+# Version 1.2 Update
 
-## Added
-- Support for the new TfL Cycle Hire Scheme Dock Asset
+## Changed
+- Layouts got updated to fit with the new Layout System
